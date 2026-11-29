@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-11-29T10:48:21.242Z",
+  "updated_at": "2026-11-29T10:48:28.957Z",
   "deleted_ids": [],
   "cases": [
     {
@@ -31,16 +31,16 @@
       "address_region": "منطقة مكة المكرمة",
       "live_stamped": true,
       "before_gdrive_file_id": "",
-      "before_cloud_url": "",
-      "before_filename": "",
+      "before_cloud_url": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu",
+      "before_filename": "SWRI_LA01-6-MH03_2026-11-29_before_mx1ptq01.mp4",
       "after_gdrive_file_id": "",
       "after_cloud_url": "",
       "after_filename": "",
       "gis_notes": "",
       "video_filename": "",
       "cloud_video_url": "",
-      "updated_at": "2026-11-29T10:47:50.434Z",
-      "created_at": "2026-11-29T10:47:50.434Z"
+      "updated_at": "2026-11-29T10:48:22.713Z",
+      "created_at": "2026-11-29T10:48:22.713Z"
     },
     {
       "id": "SWRI_1795944697573",
