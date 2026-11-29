@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-11-29T12:55:42.090Z",
+  "updated_at": "2026-11-29T13:25:42.009Z",
   "deleted_ids": [
     "SWRI_1795949270421",
     "SWRI_1795944697573",
@@ -10,6 +10,36 @@
     "SWRI_1795951958615"
   ],
   "cases": [
+    {
+      "id": "SWRI_1795958725964",
+      "event_title": "تقرير حالة مطرية — مشروع الصواري",
+      "event_date": "2026-11-29",
+      "status": "ready",
+      "condition": "cleared",
+      "supervisor": "م. قسم المراقبة والجودة",
+      "mh_id": "LA01-4-MH02",
+      "line_code": "LA01-4",
+      "diameter": "600 mm",
+      "length_m": 100,
+      "slope": null,
+      "gl": 4.615,
+      "il": 1.74,
+      "utm_x": 509267.03,
+      "utm_y": 2407679.41,
+      "lat": 21.772775,
+      "lng": 39.089637,
+      "layout": "side-by-side",
+      "resolution": "720p",
+      "duration_sec": 11.3,
+      "size_bytes": 3632943,
+      "video_ext": "webm",
+      "video_mime": "video/webm;codecs=vp9",
+      "video_filename": "SWRI_LA01-4-MH02_2026-11-29_BeforeAfter.webm",
+      "gis_notes": "قبل ",
+      "cloud_video_url": "",
+      "updated_at": "2026-11-29T13:25:25.969Z",
+      "created_at": "2026-11-29T13:25:25.969Z"
+    },
     {
       "id": "SWRI_1795955080196",
       "event_title": "بلاغ ميداني — LA01-6-MH03",
