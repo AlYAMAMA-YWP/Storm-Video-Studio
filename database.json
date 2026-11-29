@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-11-29T12:28:02.911Z",
+  "updated_at": "2026-11-29T12:55:42.090Z",
   "deleted_ids": [
     "SWRI_1795949270421",
     "SWRI_1795944697573",
@@ -47,18 +47,18 @@
       "after_repo_path": "uploads/2026-11-29/SWRI_LA01-6-MH03_2026-11-29_after_mx1tbdfc.mp4",
       "after_filename": "SWRI_LA01-6-MH03_2026-11-29_after_mx1tbdfc.mp4",
       "gis_notes": "",
-      "video_filename": "SWRI_LA01-6-MH03_2026-11-29_pip.webm",
+      "video_filename": "SWRI_LA01-6-MH03_2026-11-29_stacked.webm",
       "cloud_video_url": "https://drive.google.com/file/d/1fSn1oIzi0mY75EPFqReSxFh_qpHwIyIC/view",
       "upload_pending": false,
-      "updated_at": "2026-11-29T12:28:02.281Z",
+      "updated_at": "2026-11-29T12:55:26.985Z",
       "created_at": "2026-11-29T12:25:53.678Z",
       "exported_gdrive_file_id": "1fSn1oIzi0mY75EPFqReSxFh_qpHwIyIC",
       "exported_remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/Storm-Video-Studio/main/uploads/2026-11-29/SWRI_LA01-6-MH03_2026-11-29_pip.webm",
       "exported_repo_path": "uploads/2026-11-29/SWRI_LA01-6-MH03_2026-11-29_pip.webm",
-      "layout": "pip",
+      "layout": "stacked",
       "resolution": "720p",
       "duration_sec": 6.2,
-      "size_bytes": 1252037,
+      "size_bytes": 1368750,
       "video_ext": "webm",
       "video_mime": "video/webm;codecs=vp9"
     }
