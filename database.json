@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-11-29T11:33:14.031Z",
+  "updated_at": "2026-11-29T11:34:18.486Z",
   "deleted_ids": [
     "SWRI_1795949270421",
     "SWRI_1795944697573",
@@ -13,7 +13,7 @@
       "id": "SWRI_1795951958615",
       "event_title": "بلاغ ميداني — LA01-6-MH03",
       "event_date": "2026-11-29",
-      "status": "pending_merge",
+      "status": "ready",
       "condition": "cleared",
       "supervisor": "مشرف ميداني",
       "mh_id": "LA01-6-MH03",
@@ -46,11 +46,17 @@
       "after_repo_path": "uploads/2026-11-29/SWRI_LA01-6-MH03_2026-11-29_after_mx1rfrir.mp4",
       "after_filename": "SWRI_LA01-6-MH03_2026-11-29_after_mx1rfrir.mp4",
       "gis_notes": "",
-      "video_filename": "",
+      "video_filename": "SWRI_LA01-6-MH03_2026-11-29_side-by-side.webm",
       "cloud_video_url": "",
       "upload_pending": false,
-      "updated_at": "2026-11-29T11:33:12.913Z",
-      "created_at": "2026-11-29T11:33:12.914Z"
+      "updated_at": "2026-11-29T11:34:11.549Z",
+      "created_at": "2026-11-29T11:33:12.914Z",
+      "layout": "side-by-side",
+      "resolution": "720p",
+      "duration_sec": 14.9,
+      "size_bytes": 3128463,
+      "video_ext": "webm",
+      "video_mime": "video/webm;codecs=vp9"
     }
   ]
 }
