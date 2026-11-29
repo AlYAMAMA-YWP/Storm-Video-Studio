@@ -1,42 +1,10 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-11-29T11:02:54.828Z",
+  "updated_at": "2026-11-29T11:02:57.490Z",
   "deleted_ids": [
-    "SWRI_1795949270421"
+    "SWRI_1795949270421",
+    "SWRI_1795944697573"
   ],
-  "cases": [
-    {
-      "id": "SWRI_1795944697573",
-      "event_title": "بلاغ ميداني — LA01-6-MH03",
-      "event_date": "2026-11-29",
-      "status": "pending_merge",
-      "condition": "cleared",
-      "supervisor": "مشرف ميداني",
-      "mh_id": "LA01-6-MH03",
-      "line_code": "LA01-6",
-      "diameter": "500 mm",
-      "length_m": 1.8,
-      "slope": 0.02,
-      "gl": 3.207,
-      "il": 0.97,
-      "utm_x": 504789.51,
-      "utm_y": 2411698.01,
-      "lat": 21.8091,
-      "lng": 39.046339,
-      "altitude_m": 12.500000953674316,
-      "speed_kmh": 0.09115150719881059,
-      "heading_deg": 5.399999999999977,
-      "address_street": "مشروع تصريف أمطار الصواري",
-      "address_district": "البحيرات",
-      "address_city": "جدة",
-      "address_region": "منطقة مكة المكرمة",
-      "live_stamped": true,
-      "gis_notes": "",
-      "video_filename": "",
-      "cloud_video_url": "",
-      "updated_at": "2026-11-29T09:57:06.257Z",
-      "created_at": "2026-11-29T09:57:06.257Z"
-    }
-  ]
+  "cases": []
 }
