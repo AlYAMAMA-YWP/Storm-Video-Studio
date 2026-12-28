@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-12-28T09:13:21.070Z",
+  "updated_at": "2026-12-28T09:13:32.268Z",
   "portal_pin_hash": "16e054be3e28a7dd1939f8b904613f74e040e7d1a39d19fa8ac4927899a7956c",
   "deleted_ids": [
     "SWRI_1795949270421",
@@ -15,7 +15,8 @@
     "SWRI_1798434903944",
     "SWRI_1796016322829",
     "SWRI_1796016086314",
-    "SWRI_1796015962697"
+    "SWRI_1796015962697",
+    "SWRI_1795958725964"
   ],
   "cases": [
     {
@@ -66,39 +67,6 @@
       "exported_gdrive_file_id": "",
       "updated_at": "2026-12-28T09:13:08.544Z",
       "created_at": "2026-12-28T06:56:48.001Z"
-    },
-    {
-      "id": "SWRI_1795958725964",
-      "event_title": "تقرير حالة مطرية — مشروع الصواري",
-      "event_date": "2026-11-29",
-      "status": "ready",
-      "condition": "cleared",
-      "supervisor": "م. قسم المراقبة والجودة",
-      "mh_id": "LA01-4-MH02",
-      "line_code": "LA01-4",
-      "diameter": "600 mm",
-      "length_m": 100,
-      "slope": null,
-      "gl": 4.615,
-      "il": 1.74,
-      "utm_x": 509267.03,
-      "utm_y": 2407679.41,
-      "lat": 21.772775,
-      "lng": 39.089637,
-      "layout": "side-by-side",
-      "resolution": "720p",
-      "duration_sec": 11.3,
-      "size_bytes": 3632943,
-      "video_ext": "webm",
-      "video_mime": "video/webm;codecs=vp9",
-      "video_filename": "SWRI_LA01-4-MH02_2026-11-29_BeforeAfter.webm",
-      "gis_notes": "قبل ",
-      "cloud_video_url": "https://drive.google.com/file/d/1ni5J1kEuJiJJ2dtekLp2dxUviUUYjCl3/view",
-      "exported_remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/Storm-Video-Studio/main/uploads/2026-11-29/SWRI_LA01-4-MH02_2026-11-29_BeforeAfter.webm",
-      "exported_repo_path": "uploads/2026-11-29/SWRI_LA01-4-MH02_2026-11-29_BeforeAfter.webm",
-      "exported_gdrive_file_id": "1ni5J1kEuJiJJ2dtekLp2dxUviUUYjCl3",
-      "updated_at": "2026-11-29T13:25:52.056Z",
-      "created_at": "2026-11-29T13:25:52.056Z"
     }
   ]
 }
