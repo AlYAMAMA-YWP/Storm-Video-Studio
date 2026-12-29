@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-12-29T08:07:47.301Z",
+  "updated_at": "2026-12-29T08:07:56.567Z",
   "portal_pin_hash": "16e054be3e28a7dd1939f8b904613f74e040e7d1a39d19fa8ac4927899a7956c",
   "deleted_ids": [
     "SWRI_1795949270421",
@@ -62,9 +62,12 @@
           "y": 0.04
         }
       },
-      "cloud_video_url": "",
-      "updated_at": "2026-12-29T08:07:39.008Z",
-      "created_at": "2026-12-29T08:07:39.008Z"
+      "cloud_video_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/Storm-Video-Studio/main/uploads/2026-12-29/SWRI_LA01-4-MH63-CB04_2026-12-29_BeforeAfter.mp4",
+      "exported_remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/Storm-Video-Studio/main/uploads/2026-12-29/SWRI_LA01-4-MH63-CB04_2026-12-29_BeforeAfter.mp4",
+      "exported_repo_path": "uploads/2026-12-29/SWRI_LA01-4-MH63-CB04_2026-12-29_BeforeAfter.mp4",
+      "exported_gdrive_file_id": "",
+      "updated_at": "2026-12-29T08:07:55.869Z",
+      "created_at": "2026-12-29T08:07:55.869Z"
     },
     {
       "id": "SWRI_1798531529891",
