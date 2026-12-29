@@ -1,7 +1,7 @@
 {
   "project": "Al Sawari GIS Video Studio (SWRI)",
   "project_no": "001/7513/04/00/4",
-  "updated_at": "2026-12-28T09:13:32.268Z",
+  "updated_at": "2026-12-29T08:05:36.077Z",
   "portal_pin_hash": "16e054be3e28a7dd1939f8b904613f74e040e7d1a39d19fa8ac4927899a7956c",
   "deleted_ids": [
     "SWRI_1795949270421",
@@ -19,6 +19,53 @@
     "SWRI_1795958725964"
   ],
   "cases": [
+    {
+      "id": "SWRI_1798531529891",
+      "event_title": "تقرير حالة مطرية — مشروع الصواري",
+      "event_date": "2026-12-29",
+      "status": "ready",
+      "condition": "cleared",
+      "supervisor": "م. قسم المراقبة والجودة",
+      "mh_id": "LA01-4-MH63-CB04",
+      "line_code": "LA01-4",
+      "diameter": "1800 mm",
+      "length_m": 94.5,
+      "slope": 0.01,
+      "gl": 2.632,
+      "il": 0.403,
+      "utm_x": 507852,
+      "utm_y": 2411785,
+      "lat": 21.8098753,
+      "lng": 39.075969,
+      "coord_source": "قراءة من ختم الفيديو (PhotoStamp/OCR)",
+      "layout": "side-by-side",
+      "resolution": "1080p",
+      "duration_sec": 15.8,
+      "size_bytes": 16620127,
+      "video_ext": "mp4",
+      "video_mime": "video/mp4",
+      "video_filename": "SWRI_LA01-4-MH63-CB04_2026-12-29_BeforeAfter.mp4",
+      "gis_notes": "",
+      "badge_config": {
+        "before": {
+          "ar": "قبل الحالة المطرية",
+          "en": "Before Rain Event",
+          "visible": true,
+          "x": 0.04,
+          "y": 0.04
+        },
+        "after": {
+          "ar": "بعد الحالة المطرية",
+          "en": "After Rain Event",
+          "visible": true,
+          "x": 0.04,
+          "y": 0.04
+        }
+      },
+      "cloud_video_url": "",
+      "updated_at": "2026-12-29T08:05:29.894Z",
+      "created_at": "2026-12-29T08:05:29.894Z"
+    },
     {
       "id": "SWRI_1798441000238",
       "event_title": "تقرير حالة مطرية — مشروع الصواري",
